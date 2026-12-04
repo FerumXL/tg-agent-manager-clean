@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "persona": {
+    "active": "Мой стиль",
+    "custom": {}
+  },
+  "rules": [],
+  "cloud_dm": false,
+  "schedule": {
+    "mode": "off",
+    "from": "23:00",
+    "to": "08:00",
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "presence": "always",
+    "idle_min": 10,
+    "own_pause_min": 2,
+    "away_until": 0.0,
+    "mute_until": 0.0,
+    "plan": [],
+    "chat_mute": {},
+    "away_note": "",
+    "sleep": false
+  },
+  "morning": {
+    "on": false,
+    "time": "09:00",
+    "people": true
+  },
+  "unanswered": {
+    "me_days": 1,
+    "them_days": 3,
+    "max_days": 45,
+    "skip": ""
+  },
+  "translate": {
+    "on": true,
+    "cloud": false
+  },
+  "scam": {
+    "on": true
+  },
+  "journal": {
+    "text": true,
+    "days": 30
+  },
+  "profile": {
+    "cloud": true
+  },
+  "pace": {
+    "typing": true,
+    "typing_cps": 25,
+    "typing_max": 8,
+    "per_min": 4,
+    "gap_sec": 0,
+    "loop_guard": true
+  },
+  "important": {
+    "keywords": "",
+    "ignore": "",
+    "money": true,
+    "time": false,
+    "private": true,
+    "remind_min": 0,
+    "summary": true,
+    "summary_time": "22:00"
+  },
+  "memory": {
+    "on": true,
+    "cloud": false,
+    "log": true
+  },
+  "cost": {
+    "price_in": 0.1,
+    "price_out": 0.5,
+    "warn": 80,
+    "chat_limit": 0,
+    "cheap": false,
+    "auto_cheap": false,
+    "strong_model": "",
+    "strong_len": 250
+  },
+  "prompt": {
+    "extra": ""
+  },
+  "queue": {
+    "ttl_h": 12,
+    "auto_day": 10
+  },
+  "auto_ok": [],
+  "rehearse": {
+    "mode": "cloud",
+    "max": 20,
+    "last": 500,
+    "nick": ""
+  },
+  "guard": {
+    "on": true,
+    "attack": "draft",
+    "lock_session": false
+  },
+  "watch": {
+    "on": false,
+    "words": "",
+    "people": "",
+    "links": true,
+    "bot": false
+  },
+  "saver": {
+    "level": "rules",
+    "threshold": 90,
+    "max_len": 40,
+    "on": false,
+    "from": 1500,
+    "keep": 5
+  },
+  "learn": {
+    "on": true,
+    "examples": 3
+  },
+  "control": {
+    "saved": true,
+    "bot": false,
+    "hotkey": "ctrl+shift+f11",
+    "delete_cmd": true,
+    "remote_on": false,
+    "d_send": false,
+    "d_sign": false,
+    "owners": [],
+    "feedback": "here",
+    "feedback_sec": 15,
+    "second_d": "chat"
+  },
+  "nocloud": [],
+  "night": {
+    "on": false,
+    "from": "23:00",
+    "to": "08:00",
+    "chats": []
+  },
+  "streak": {
+    "on": true,
+    "n": 15,
+    "min": 3,
+    "pause_min": 15
+  },
+  "restart": {
+    "on": true
+  },
+  "report": {
+    "weekly": true,
+    "day": 0,
+    "time": "10:00",
+    "last": ""
+  },
+  "fb": {
+    "auto": true,
+    "rules": [],
+    "suggest_at": 3
+  },
+  "twin": {
+    "on": false,
+    "strength": 60,
+    "examples": false,
+    "chats": {},
+    "k": 4,
+    "post": true
+  },
+  "game": {
+    "on": false,
+    "procs": "javaw.exe, Minecraft.Windows.exe, cs2.exe, dota2.exe, RobloxPlayerBeta.exe, Barotrauma.exe",
+    "later": false,
+    "text": "в игре, отвечу позже"
+  },
+  "react": {
+    "on": false,
+    "per_hour": 10,
+    "in_ask": false
+  },
+  "agree": {
+    "on": false
+  },
+  "templates": {},
+  "media": {
+    "voice": true,
+    "model": "small",
+    "device": "cpu",
+    "lang": "ru",
+    "ocr": true,
+    "vision": true,
+    "vision_model": "",
+    "docs": true,
+    "stickers": true,
+    "dm": true,
+    "max_mb": 20,
+    "max_sec": 300,
+    "timeout": 180,
+    "max_chars": 1200,
+    "warm": false,
+    "warn_sec": 40
+  },
+  "call": {
+    "agent": "",
+    "aliases": "",
+    "commands": "",
+    "name": true,
+    "cmd": true,
+    "reply": true,
+    "tag": true,
+    "chats": {},
+    "per_person": 60,
+    "per_chat": 250,
+    "refuse": true,
+    "summary_n": 60
+  },
+  "web": {
+    "on": false,
+    "host": "127.0.0.1",
+    "port": 8765,
+    "names": "",
+    "pw": "",
+    "cert": "",
+    "key": "",
+    "hours": 12
+  },
+  "ui": {
+    "theme": "dark"
+  }
+}

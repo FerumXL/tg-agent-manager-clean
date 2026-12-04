@@ -1,0 +1,57 @@
+# настройки и данные пользователя
+settings.json
+features.json
+config.json
+*.session
+*.session-journal
+*.db
+*.sqlite
+.env
+.env.*
+secrets*
+*.key
+*.pem
+# журналы, логи, память, оценки
+*.log
+*.jsonl
+journal*
+memory*.json
+edits*.json
+feedback*.json
+inbox*.json
+drafts*.json
+sent*.json
+seen*.json
+stats*.json
+style*.json
+usage*.json
+quota*.json
+todo*.json
+kb*.json
+alive.json
+running.json
+restarts.json
+no_restart
+# результаты облачных проверок и корпусы
+tests/*_cloud.json
+tests/*cloud*.json
+tests/regress_runs.json
+quality*.json
+# копии, модели, кэш, сборки
+backups/
+bak_*/
+snap*/
+models/
+media_tmp/
+media_cache.json
+__pycache__/
+*.pyc
+build/
+dist/
+.released/
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+TGAgentManager/

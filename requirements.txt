@@ -1,0 +1,15 @@
+# Основное (обязательно)
+Telethon==1.46.0
+PySide6==6.12.0
+qasync==0.28.0
+qrcode==8.2
+pypdf==7.0.0
+numpy==2.5.4
+# Распознавание голосовых (необязательно, большие пакеты)
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+av==19.0.2
+onnxruntime==1.32.0
+tokenizers==0.23.3
+# Сборка exe (необязательно)
+pyinstaller==6.22.3
